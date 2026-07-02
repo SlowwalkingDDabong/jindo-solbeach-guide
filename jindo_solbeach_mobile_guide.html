@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>진도 쏠비치 가족여행 모바일 가이드</title>
+  <style>
+    :root{
+      --bg:#f6f7f3; --card:#ffffff; --ink:#1f2933; --muted:#67727e; --line:#e6e9df;
+      --brand:#0f766e; --brand2:#115e59; --soft:#e9f7f4; --soft2:#fff7ed; --blue:#eef6ff;
+      --shadow:0 10px 30px rgba(15, 23, 42, .08); --radius:22px;
+      --safe-bottom:env(safe-area-inset-bottom, 0px);
+    }
+    *{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Noto Sans KR",Arial,sans-serif;line-height:1.55;padding-bottom:calc(76px + var(--safe-bottom));}
+    a{color:inherit} .wrap{width:min(940px,100%);margin:0 auto;padding:16px 14px 24px}.hero{background:linear-gradient(135deg,#0f766e,#0f9f8f);color:white;border-radius:28px;padding:24px 20px 22px;box-shadow:var(--shadow);position:relative;overflow:hidden}.hero:after{content:"";position:absolute;right:-50px;top:-50px;width:160px;height:160px;border-radius:50%;background:rgba(255,255,255,.13)}.kicker{font-size:13px;opacity:.88;margin-bottom:8px}.hero h1{font-size:30px;line-height:1.1;margin:0 0 10px;letter-spacing:-.05em}.subtitle{font-size:15px;opacity:.96;margin:0}.chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px}.chip{background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.22);padding:7px 10px;border-radius:999px;font-size:13px}.quick{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:14px 0}.quick .q{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:13px;box-shadow:0 4px 18px rgba(15,23,42,.04)}.q b{display:block;font-size:16px}.q span{display:block;color:var(--muted);font-size:12px;margin-top:2px}section{scroll-margin-top:14px;margin:16px 0}.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:18px 16px;box-shadow:0 6px 24px rgba(15,23,42,.05)}h2{font-size:22px;margin:0 0 12px;letter-spacing:-.04em}h3{font-size:17px;margin:18px 0 8px;letter-spacing:-.03em}.lead{color:var(--muted);margin:0 0 12px}.note{background:var(--soft2);border:1px solid #fed7aa;border-radius:18px;padding:12px 13px;font-size:14px}.info-grid{display:grid;gap:10px}.info-item{display:flex;justify-content:space-between;gap:10px;align-items:center;background:#fafafa;border:1px solid #edf0e8;border-radius:16px;padding:12px}.info-item .label{color:var(--muted);font-size:13px}.info-item .value{font-weight:800;text-align:right}.mapbox{background:linear-gradient(#eef9ff,#f8fffb);border:1px solid var(--line);border-radius:20px;padding:14px;overflow:hidden}.floor{margin:10px 0;padding:13px;border-radius:18px;background:white;border:1px solid #e7ece5}.floor-title{font-weight:900;color:var(--brand2);margin-bottom:8px}.pins{display:grid;grid-template-columns:repeat(2,1fr);gap:8px}.pin{background:var(--soft);border:1px solid #ccebe5;border-radius:14px;padding:9px;font-size:13px}.pin.important{background:#e0f2fe;border-color:#bae6fd}.pin.warn{background:#fff7ed;border-color:#fed7aa}.route{margin-top:10px;background:#ffffff;border:1px dashed #a7d8d0;border-radius:16px;padding:12px;font-size:14px}.day{background:#fbfcfa;border:1px solid #edf0e8;border-radius:18px;padding:12px;margin:12px 0}.day-title{display:flex;justify-content:space-between;gap:10px;align-items:center;font-weight:900;margin-bottom:8px}.tag{font-size:12px;color:var(--brand2);background:var(--soft);padding:4px 8px;border-radius:999px;white-space:nowrap}.time-row{display:grid;grid-template-columns:64px 1fr;gap:10px;border-top:1px solid #eef1e9;padding:10px 0}.time-row:first-of-type{border-top:0}.time{font-weight:900;color:var(--brand2);font-variant-numeric:tabular-nums}.todo b{display:block}.todo span{display:block;color:var(--muted);font-size:13px}.cards{display:grid;gap:10px}.mini-card{border:1px solid var(--line);border-radius:18px;padding:13px;background:#fff}.mini-card b{display:block;margin-bottom:4px}.mini-card p{margin:0;color:var(--muted);font-size:14px}.spot{display:grid;gap:10px}.spot-card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:14px}.spot-card .top{display:flex;justify-content:space-between;gap:8px;align-items:start}.score{font-size:12px;background:#eef6ff;border:1px solid #cfe8ff;color:#1d4ed8;padding:4px 8px;border-radius:999px;white-space:nowrap}.spot-card p{margin:8px 0 0;color:var(--muted);font-size:14px}.faq details{border:1px solid var(--line);border-radius:16px;padding:12px;background:#fff;margin:9px 0}.faq summary{font-weight:800;cursor:pointer}.faq p{margin:8px 0 0;color:var(--muted);font-size:14px}.check{display:grid;grid-template-columns:1fr;gap:9px}.check label{display:flex;gap:10px;align-items:flex-start;border:1px solid var(--line);background:#fff;border-radius:15px;padding:11px}.check input{width:20px;height:20px;accent-color:var(--brand);margin-top:2px}.source{font-size:12px;color:var(--muted)}.bottom-nav{position:fixed;z-index:50;left:0;right:0;bottom:0;background:rgba(255,255,255,.94);backdrop-filter:blur(16px);border-top:1px solid var(--line);padding:8px 8px calc(8px + var(--safe-bottom));display:flex;justify-content:space-around;gap:6px}.bottom-nav a{flex:1;text-decoration:none;text-align:center;font-size:11px;color:#53606b;border-radius:14px;padding:7px 4px}.bottom-nav a .ico{display:block;font-size:19px;line-height:1.05}.bottom-nav a.active,.bottom-nav a:focus{background:var(--soft);color:var(--brand2);font-weight:800}.desktop-nav{display:none}
+    @media(min-width:760px){body{padding-bottom:0}.wrap{display:grid;grid-template-columns:1fr 180px;gap:18px}.hero,.quick,main{grid-column:1}.desktop-nav{display:block;grid-column:2;grid-row:1 / span 3;position:sticky;top:18px;align-self:start;background:rgba(255,255,255,.9);border:1px solid var(--line);border-radius:22px;padding:12px;box-shadow:var(--shadow)}.desktop-nav a{display:block;text-decoration:none;padding:10px;border-radius:14px;color:var(--muted);font-size:14px}.desktop-nav a:hover{background:var(--soft);color:var(--brand2)}.bottom-nav{display:none}.quick{grid-template-columns:repeat(4,1fr)}.info-grid{grid-template-columns:1fr 1fr}.spot{grid-template-columns:1fr 1fr}.pins{grid-template-columns:repeat(4,1fr)}.hero h1{font-size:38px}.check{grid-template-columns:1fr 1fr}}
+  </style>
+</head>
+<body>
+  <div class="wrap" id="top">
+    <header class="hero">
+      <div class="kicker">모바일 여행 가이드 · 개인정보 최소화 버전</div>
+      <h1>진도 쏠비치<br>가족여행</h1>
+      <p class="subtitle">2026. 8. 15(토) ~ 8. 18(화) · 광주광역시 출발 · 4인 가족 맞춤형</p>
+      <div class="chips"><span class="chip">쌍둥이 딸</span><span class="chip">물놀이 중심</span><span class="chip">재활 배려</span><span class="chip">3박 4일</span></div>
+    </header>
+
+    <div class="quick">
+      <div class="q"><b>10:00~22:00</b><span>인피니티풀</span></div>
+      <div class="q"><b>10:00~20:00</b><span>키즈풀 하이시즌</span></div>
+      <div class="q"><b>12~16시</b><span>실외 관광 최소화</span></div>
+      <div class="q"><b>관광 30%</b><span>리조트 70% 추천</span></div>
+    </div>
+
+    <nav class="desktop-nav" aria-label="데스크톱 목차">
+      <a href="#info">🏨 운영정보</a><a href="#timeline">🗓️ 일정</a><a href="#summer">☀️ 한여름</a><a href="#nearby">📍 주변관광</a><a href="#food">🍽️ 식사</a><a href="#faq">❓ FAQ</a><a href="#checklist">🎒 준비물</a>
+    </nav>
+
+    <main>
+      <section id="info" class="card">
+        <h2>🏨 운영정보 · 리조트 지도</h2>
+        <p class="lead">현장에서 가장 자주 볼 페이지. 수영장 정보는 별도 꼭지로 빼지 않고 여기와 일정 안에 넣었다.</p>
+        <div class="info-grid">
+          <div class="info-item"><span class="label">체크인</span><span class="value">15:00</span></div>
+          <div class="info-item"><span class="label">체크아웃</span><span class="value">11:00</span></div>
+          <div class="info-item"><span class="label">조식</span><span class="value">07:30~10:30</span></div>
+          <div class="info-item"><span class="label">인피니티풀</span><span class="value">10:00~22:00</span></div>
+          <div class="info-item"><span class="label">키즈풀</span><span class="value">10:00~20:00</span></div>
+          <div class="info-item"><span class="label">사우나</span><span class="value">현장 확인</span></div>
+        </div>
+        <h3>가족용 간단 지도</h3>
+        <div class="mapbox">
+          <div class="floor"><div class="floor-title">웰컴센터 1층</div><div class="pins"><div class="pin">☕ 베이커리&카페</div><div class="pin">🛍️ 어바니샵</div><div class="pin important">📸 로비·포토존</div><div class="pin">🚗 출입 동선</div></div></div>
+          <div class="floor"><div class="floor-title">웰컴센터 지하 1층</div><div class="pins"><div class="pin important">🍳 셰프스키친</div><div class="pin">🦐 씨푸드테이블</div><div class="pin">🍺 더 펍</div><div class="pin warn">🛒 편의점</div></div></div>
+          <div class="floor"><div class="floor-title">웰컴센터 지하 2층</div><div class="pins"><div class="pin important">🌊 인피니티풀</div><div class="pin important">👧 키즈풀</div><div class="pin">♨️ 사우나</div><div class="pin">🧺 코인세탁실</div></div></div>
+          <div class="route">추천 동선: 객실 → 웰컴센터 → 조식/편의점 → 수영장 → 객실 휴식. 재활 중인 가족은 “왕복 이동 횟수”를 줄이는 게 핵심.</div>
+        </div>
+      </section>
+
+      <section id="timeline" class="card">
+        <h2>🗓️ 3박 4일 타임라인</h2>
+        <p class="lead">Day 2는 리조트, Day 3은 짧은 관광, Day 4는 무리 없는 귀가 중심.</p>
+        <div class="day"><div class="day-title">Day 1 · 8/15 토 <span class="tag">이동 & 적응</span></div>
+          <div class="time-row"><div class="time">09:00</div><div class="todo"><b>광주광역시 출발</b><span>광복절 연휴라 너무 늦게 출발하지 않기</span></div></div>
+          <div class="time-row"><div class="time">12:00</div><div class="todo"><b>진도 도착 · 점심</b><span>대기 긴 맛집보다 아이 먹기 편한 곳</span></div></div>
+          <div class="time-row"><div class="time">15:00</div><div class="todo"><b>체크인 · 객실 휴식</b><span>다리 휴식 우선</span></div></div>
+          <div class="time-row"><div class="time">17:00</div><div class="todo"><b>리조트 적응 산책</b><span>30분 이내, 사진 중심</span></div></div>
+          <div class="time-row"><div class="time">20:00</div><div class="todo"><b>야경 산책</b><span>아이 컨디션 좋을 때만</span></div></div>
+        </div>
+        <div class="day"><div class="day-title">Day 2 · 8/16 일 <span class="tag">리조트 메인</span></div>
+          <div class="time-row"><div class="time">07:30</div><div class="todo"><b>조식</b><span>붐비기 전 입장 추천</span></div></div>
+          <div class="time-row"><div class="time">10:00</div><div class="todo"><b>오전 물놀이</b><span>키즈풀·인피니티풀, 햇빛 강해지기 전</span></div></div>
+          <div class="time-row"><div class="time">12:30</div><div class="todo"><b>점심 · 객실 낮잠</b><span>이 시간이 여행 성공 포인트</span></div></div>
+          <div class="time-row"><div class="time">16:30</div><div class="todo"><b>간식 · 수영 준비</b><span>선크림 다시 바르기</span></div></div>
+          <div class="time-row"><div class="time">17:00</div><div class="todo"><b>오후 물놀이</b><span>노을 시간과 연결</span></div></div>
+        </div>
+        <div class="day"><div class="day-title">Day 3 · 8/17 월 <span class="tag">짧은 주변 관광</span></div>
+          <div class="time-row"><div class="time">07:30</div><div class="todo"><b>조식</b><span>오전 관광 전 든든하게</span></div></div>
+          <div class="time-row"><div class="time">09:30</div><div class="todo"><b>운림산방 또는 진도개테마파크</b><span>한 곳만 선택, 낮 더위 전 복귀</span></div></div>
+          <div class="time-row"><div class="time">12:30</div><div class="todo"><b>점심 · 객실 휴식</b><span>12~16시는 실외 관광 금지에 가깝게</span></div></div>
+          <div class="time-row"><div class="time">17:00</div><div class="todo"><b>리조트 물놀이 또는 세방낙조</b><span>컨디션 좋으면 노을 드라이브</span></div></div>
+        </div>
+        <div class="day"><div class="day-title">Day 4 · 8/18 화 <span class="tag">정리 & 귀가</span></div>
+          <div class="time-row"><div class="time">07:30</div><div class="todo"><b>조식</b><span>마지막 날은 여유롭게</span></div></div>
+          <div class="time-row"><div class="time">09:30</div><div class="todo"><b>짐 정리 · 마지막 사진</b><span>체크아웃 전 무리 금지</span></div></div>
+          <div class="time-row"><div class="time">11:00</div><div class="todo"><b>체크아웃</b><span>진도타워는 선택</span></div></div>
+          <div class="time-row"><div class="time">13:00</div><div class="todo"><b>광주광역시 출발</b><span>아이 낮잠 시간 활용</span></div></div>
+        </div>
+      </section>
+
+      <section id="summer" class="card">
+        <h2>☀️ 한여름 운영법</h2>
+        <div class="cards">
+          <div class="mini-card"><b>12:00~16:30은 비워두기</b><p>밖에서 뭘 하려 하지 말고 점심, 낮잠, 카페, 객실 놀이로 채운다.</p></div>
+          <div class="mini-card"><b>물놀이는 2번으로 나누기</b><p>10:00~11:30 / 17:00 이후가 가장 현실적이다.</p></div>
+          <div class="mini-card"><b>재활 중인 가족 기준</b><p>관광지 수보다 이동 횟수를 줄이는 것이 중요하다.</p></div>
+          <div class="mini-card"><b>아이 기준</b><p>관광지보다 물놀이, 간식, 낮잠, 사진이 더 오래 간다.</p></div>
+        </div>
+      </section>
+
+      <section id="nearby" class="card">
+        <h2>📍 주변 관광지</h2>
+        <p class="lead">유명한 곳보다 “짧게 다녀올 수 있는 곳” 위주. 한낮에는 피하고 오전·해질녘만 사용.</p>
+        <div class="spot">
+          <div class="spot-card"><div class="top"><b>운림산방</b><span class="score">추천 높음</span></div><p>사진이 좋고 비교적 짧게 보기 좋다. Day 3 오전 한 곳만 선택할 때 적합.</p></div>
+          <div class="spot-card"><div class="top"><b>진도개테마파크</b><span class="score">아이 추천</span></div><p>2021년생 아이들에게 직관적이다. 더위와 운영 여부 확인 후 짧게.</p></div>
+          <div class="spot-card"><div class="top"><b>세방낙조</b><span class="score">노을 추천</span></div><p>걷기보다 드라이브·노을 감상 중심으로 넣으면 좋다.</p></div>
+          <div class="spot-card"><div class="top"><b>진도타워</b><span class="score">귀가 전 선택</span></div><p>Day 4 체크아웃 후 컨디션이 좋으면 짧게 들르는 코스.</p></div>
+          <div class="spot-card"><div class="top"><b>해안 드라이브</b><span class="score">재활 배려</span></div><p>차 안에서 풍경을 보는 방식이라 보행 부담이 적다.</p></div>
+        </div>
+      </section>
+
+      <section id="food" class="card">
+        <h2>🍽️ 식사 원칙</h2>
+        <div class="cards">
+          <div class="mini-card"><b>맛집보다 대기시간</b><p>쌍둥이와 재활 가족이 있으므로 오래 기다리는 맛집은 피한다.</p></div>
+          <div class="mini-card"><b>점심은 가볍게</b><p>물놀이 전후에는 아이들이 먹기 쉬운 메뉴가 우선.</p></div>
+          <div class="mini-card"><b>편의점 활용</b><p>과일, 우유, 물, 아이 간식은 미리 확보하면 편하다.</p></div>
+        </div>
+      </section>
+
+      <section id="faq" class="card faq">
+        <h2>❓ 자주 묻는 것</h2>
+        <details open><summary>키즈풀은 독립 시설이야?</summary><p>별도 건물의 독립 실내시설이라기보다 인피니티풀 이용 구역 안에서 따로 운영시간이 안내되는 키즈풀로 보는 것이 안전하다. 현장 배치와 운영은 방문 전 리조트에 확인.</p></details>
+        <details><summary>실내 수영장은 확실해?</summary><p>공식 안내는 인피니티풀 중심이라 혼동될 수 있다. 현장 시즌 운영 범위는 변동 가능성이 있어, 예약 후 리조트에 “실내풀/키즈풀/사우나 운영 여부”를 직접 확인하는 것이 좋다.</p></details>
+        <details><summary>한낮에 관광하면 안 돼?</summary><p>8월 중순에는 12~16시 실외 관광은 피하는 편이 좋다. 관광은 오전 9~11시 또는 해질녘에 짧게만 추천.</p></details>
+        <details><summary>3박 4일인데 리조트만 있으면 지루하지 않을까?</summary><p>그래서 Day 3 오전에 운림산방 또는 진도개테마파크, 해질녘에 세방낙조를 선택 코스로 넣었다.</p></details>
+      </section>
+
+      <section id="checklist" class="card">
+        <h2>🎒 준비물</h2>
+        <div class="check">
+          <label><input type="checkbox">아이 래시가드, 아쿠아슈즈, 수영모자</label>
+          <label><input type="checkbox">선크림, 선스틱, 아쿠아햇, 얇은 긴팔</label>
+          <label><input type="checkbox">색칠북, 스티커북, 작은 장난감, 태블릿</label>
+          <label><input type="checkbox">냉찜질팩, 보호대, 편한 신발</label>
+          <label><input type="checkbox">물, 간식, 물티슈, 비닐봉투, 여벌옷</label>
+          <label><input type="checkbox">수영장 운영 여부 방문 전 최종 확인</label>
+        </div>
+      </section>
+
+      <section class="card source">
+        <h2>참고</h2>
+        <p>운영시간은 쏠비치 진도 공식 안내와 예약 사이트 안내를 기준으로 정리했다. 시즌·기상·점검에 따라 바뀔 수 있으므로 방문 전 현장 확인이 필요하다.</p>
+      </section>
+    </main>
+  </div>
+
+  <nav class="bottom-nav" aria-label="모바일 하단 메뉴">
+    <a href="#info"><span class="ico">🏨</span>운영</a><a href="#timeline"><span class="ico">🗓️</span>일정</a><a href="#summer"><span class="ico">☀️</span>한여름</a><a href="#nearby"><span class="ico">📍</span>관광</a><a href="#faq"><span class="ico">❓</span>FAQ</a>
+  </nav>
+  <script>
+    const links=[...document.querySelectorAll('.bottom-nav a')];
+    const ids=links.map(a=>document.querySelector(a.getAttribute('href'))).filter(Boolean);
+    const obs=new IntersectionObserver(entries=>{entries.forEach(e=>{if(e.isIntersecting){links.forEach(a=>a.classList.toggle('active', a.getAttribute('href')==='#'+e.target.id));}})},{rootMargin:'-35% 0px -55% 0px',threshold:0});
+    ids.forEach(s=>obs.observe(s));
+  </script>
+</body>
+</html>
